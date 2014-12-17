@@ -28,3 +28,5 @@ This section describes how to setup a development environment to work on OpenCob
 - 3. Clone the OpenCobolIDE repository along with its submodules: ```git clone --recursive git://github.com/OpenCobolIDE/OpenCobolIDE.git```
 - 4. Navigate to the source checkout directory
 - 5. Run the IDE: ```python OpenCobolIDE```
+
+#### [[Next: Project structure>>|project-structure]]
