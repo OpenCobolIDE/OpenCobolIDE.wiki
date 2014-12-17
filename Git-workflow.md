@@ -7,3 +7,5 @@ New features are developed in a separate ``feature`` branch and merged into the 
 Bug fixes are fixed in a separate ``bugfix`` branch and merged into the master by submitting a pull request.
 
 It is OK to push documentation or trivial fixes directly to the master.
+
+#### [[Next: Tips & tricks >>|tips-&-tricks]]
