@@ -14,3 +14,5 @@ The most important files are:
 - ``setup.py``: setup file for installing the app on Linux and OS X
 - ``freeze.py``: setup file for freezing the app on OS X and Windows.
 - ``runtests.py``: run tests
+
+#### [[Next: Architecture >>|architecture]]
