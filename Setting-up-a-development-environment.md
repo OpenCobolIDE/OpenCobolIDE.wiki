@@ -5,7 +5,8 @@ This section describes how to setup a development environment to work on OpenCob
 - 1. Install PyQt4 or PyQt5 using your distribution's package manager.
 - 2. Install GnuCobol using your distribution's package manager.
 - 3. Install `pip` and `setuptools` for python 3 using your distribution's package manager.
-- 4. Clone the OpenCobolIDE repository: ```clone git://github.com/OpenCobolIDE/OpenCobolIDE.git```
+- 4. Clone the OpenCobolIDE repository: 
+        ```clone git://github.com/OpenCobolIDE/OpenCobolIDE.git```
 - 5. Navigate to the source checkout directory.
 - 6. Install OpenCobolIDE in development mode: ```pip3 install -e .```
 - 7. Run the IDE: ```python3 OpenCobolIDE```
@@ -25,7 +26,7 @@ This section describes how to setup a development environment to work on OpenCob
   - python 3.4: https://www.python.org/downloads/
   - PyQt4 or PyQt5: http://www.riverbankcomputing.com/software/pyqt/download
 - 2. Install pure python dependencies: ```pip install pyqode.qt pyqode.core pyqode.cobol```
-- 3. Clone the OpenCobolIDE repository along with its submodules: ```git clone --recursive git://github.com/OpenCobolIDE/OpenCobolIDE.git```
+- 3. Clone the OpenCobolIDE repository: ```git clone --recursive git://github.com/OpenCobolIDE/OpenCobolIDE.git```
 - 4. Navigate to the source checkout directory
 - 5. Run the IDE: ```python OpenCobolIDE```
 
