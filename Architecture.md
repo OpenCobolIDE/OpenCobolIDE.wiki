@@ -20,3 +20,6 @@ The logic of the application is contained in the ``controllers`` sub-package. Th
 The ``view`` sub-package contains the gui objects of the application: the main window, the about and preferences dialogs and some custom widgets. The source code editor widgets and the splittable tab widget are coming from the [pyQode](https://github.com/pyQode/pyQode) project.
 
 *Note that this architecture has nothing to with the MVC pattern*
+
+
+#### [[Next: Git workflow >>|git-workflow]]
