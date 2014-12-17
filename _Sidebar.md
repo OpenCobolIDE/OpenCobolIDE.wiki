@@ -4,4 +4,4 @@
 - [[Project structure|project-structure]]
 - [[Architecture|Architecture]]
 - [[Git workflow|Git-workflow]]
-- [[Tips & tricks|Tips-&-tricks]
+- [[Tips & tricks|tips-&-tricks]]
