@@ -1,7 +1,6 @@
+This section describes how to setup a development environment to work on OpenCobolIDE.
 
-This section describes how to setup a development of OpenCobolIDE for your favorite operating system.
-
-### Linux
+## Linux
 
 - 1. Install PyQt4 or PyQt5 using your distribution's package manager.
 - 2. Install GnuCobol using your distribution's package manager.
@@ -11,7 +10,7 @@ This section describes how to setup a development of OpenCobolIDE for your favor
 - 6. Install OpenCobolIDE in development mode: ```pip3 install -e .```
 - 7. Run the IDE: ```python3 OpenCobolIDE```
 
-### OS X
+## OS X
 
 - 1. Install Python3, PyQt5 and GnuCobol using your favorite package manager (homebrew, macports)
 - 2. Clone the OpenCobolIDE repository: ```clone git://github.com/OpenCobolIDE/OpenCobolIDE.git```
