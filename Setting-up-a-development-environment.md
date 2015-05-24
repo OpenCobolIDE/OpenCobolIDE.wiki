@@ -28,6 +28,8 @@ This section describes how to setup a development environment to work on OpenCob
 - 2. Install pure python dependencies: ```pip install pyqode.qt pyqode.core pyqode.cobol qdarkstyle```
 - 3. Clone the OpenCobolIDE repository: ```git clone --recursive git://github.com/OpenCobolIDE/OpenCobolIDE.git```
 - 4. Navigate to the source checkout directory
+- 5. Install OpenCobolIDE in development mode:
+     ```pip install -e .```
 - 5. Run the IDE: ```python OpenCobolIDE```
 
 #### [[Next: Project structure>>|project-structure]]
