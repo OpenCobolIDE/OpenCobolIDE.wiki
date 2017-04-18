@@ -14,7 +14,7 @@ This section describes how to setup a development environment to work on OpenCob
 ## OS X
 
 - 1. Install Python3, PyQt5 and GnuCobol using your favorite package manager (homebrew, macports)
-- 2. Clone the OpenCobolIDE repository: ```clone git://github.com/OpenCobolIDE/OpenCobolIDE.git```
+- 2. Clone the OpenCobolIDE repository: ```git clone git://github.com/OpenCobolIDE/OpenCobolIDE.git```
 - 3. Navigate to the source checkout directory.
 - 4. Install OpenCobolIDE in development mode: ```pip3 install -e .```
 - 5. Run the IDE: ```python3 OpenCobolIDE```
